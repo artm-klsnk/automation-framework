@@ -20,14 +20,13 @@ UI test automation framework for [Swag Labs](https://www.saucedemo.com) — a de
 
 ## What's covered
 
-| Area     | Scenarios                                                                                                                                         |
-| -------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Login    | Page elements, valid login, invalid credentials, locked-out user                                                                                   |
-| Products | Page elements, adding all products to cart (badge + button state), sorting by name and price, clicking a product title opens that product's detail page |
-| Cart     | Empty-cart state, added product matches the product page (description, price, quantity, remove button) — looped over every product, removing one/several/all products (card removal + badge count), clicking a product title opens that product's detail page |
-| Checkout (information) | Page elements, cart badge reflects the number of selected products, required-field validation errors (First Name, Last Name, Postal Code) |
-| Checkout (overview) | Page elements (QTY/description labels, payment/shipping info, price totals), price next to each product matches the product page, item total + tax reconcile with the displayed total, Cancel returns to the products page |
-| Checkout (complete) | Finish on the overview page lands on the order-confirmation page ("Thank you for your order!"); after filling in checkout information, clicking "Generate PDF File" downloads a PDF receipt whose order date, ship-to name/postal code, item prices, and totals (item total, tax, total) match the order just placed (overview page totals and the sum of product prices) |
+| Area | Scenarios |
+| --- | --- |
+| Login | Valid login, invalid credentials, locked-out user |
+| Products | Sorting by name and price, adding to cart, opening product details |
+| Cart | Empty state, product data matches the catalog, removing one, several or all items |
+| Checkout | Required-field validation, price and tax totals, order confirmation |
+| PDF receipt | Date, customer, prices and totals match the order |
 
 ## Getting started
 
