@@ -4,6 +4,13 @@
 
 UI test automation framework for [Swag Labs](https://www.saucedemo.com) — a demo e-commerce app — built with Playwright and TypeScript using the Page Object Model.
 
+**Highlights**
+
+- Covers login, catalog, cart and the full checkout flow
+- Downloads the PDF receipt and checks its date, customer, prices and totals against the order
+- Page Object Model with reusable components and custom fixtures
+- Runs in GitHub Actions on every pull request, with an HTML report attached
+
 ## Tech stack
 
 - [Playwright Test](https://playwright.dev/) — test runner and browser automation
